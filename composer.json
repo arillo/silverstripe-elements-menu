@@ -11,7 +11,7 @@
   ],
   "license": "MIT",
   "require": {
-    "silverstripe/framework": "^4 || ^5"
+    "silverstripe/framework": "^6"
   },
   "authors": [
     {
@@ -20,7 +20,10 @@
     }
   ],
   "extra": {
-    "installer-name": "elements-menu"
+    "installer-name": "elements-menu",
+    "branch-alias": {
+      "dev-master": "2.x-dev"
+    }
   },
   "autoload": {
     "psr-4": {

@@ -1,7 +1,7 @@
 <?php
 namespace Arillo\Elements\Menu;
 
-use SilverStripe\ORM\DataExtension;
+use SilverStripe\Core\Extension;
 
 use SilverStripe\Forms\{
     FieldList,
@@ -24,7 +24,7 @@ use Arillo\Elements\ElementURLSegmentField;
  * @subpackage Arillo\Elements\Menu
  * @author <bumbus sf@arillo.net>
  */
-class ElementBaseExtension extends DataExtension
+class ElementBaseExtension extends Extension
 {
     private static
         $db = [
@@ -70,15 +70,14 @@ class ElementBaseExtension extends DataExtension
         }
     }
 
-    public function updateCMSFields(FieldList $fields)
+    protected function updateCMSFields(FieldList $fields)
     {
         self::add_menu_fields($this->owner, $fields);
         return $fields;
     }
 
-    public function onBeforeWrite()
+    protected function onBeforeWrite()
     {
-        parent::onBeforeWrite();
         if (!$this->owner->MenuTitle) $this->owner->MenuTitle = $this->owner->Title;
     }
 }
