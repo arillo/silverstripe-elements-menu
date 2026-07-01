@@ -8,8 +8,10 @@ Adds inpage menus for Arillo\Elements.
 
 ### Requirements
 
-SilverStripe CMS ^4.0
-arillo/silverstripe-elements >=2.0.5
+SilverStripe CMS ^6
+arillo/silverstripe-elements ^3
+
+> **SilverStripe 4 & 5:** use the `1.x` release line (`composer require arillo/silverstripe-elements-menu:^1`), which supports `silverstripe/framework ^4 || ^5`. The `2.x` line targets SilverStripe 6.
 
 ## Installation
 
@@ -68,4 +70,3 @@ or you might to provide your own markup e.g.:
   </ul>
 <% end_if %>
 ```
-
