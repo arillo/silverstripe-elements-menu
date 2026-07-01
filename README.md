@@ -8,8 +8,8 @@ Adds inpage menus for Arillo\Elements.
 
 ### Requirements
 
-SilverStripe CMS ^4.0
-arillo/silverstripe-elements >=2.0.5
+SilverStripe CMS "^4 || ^5"
+arillo/silverstripe-elements "^2 || ^3"
 
 ## Installation
 
@@ -68,4 +68,3 @@ or you might to provide your own markup e.g.:
   </ul>
 <% end_if %>
 ```
-
